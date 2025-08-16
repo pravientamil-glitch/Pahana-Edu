@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+        }
+        .header {
+            background-color: violet;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .sidebar {
+            width: 220px;
+            height: 100vh;
+            background-color: violet;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding-top: 60px;
+        }
+        .sidebar a {
+            display: block;
+            padding: 12px;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .main {
+            margin-left: 230px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        #submit {
+  padding: 5px 15px;
+  font-size: 15px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  color:violet;
+  background-color:whitesmoke;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 0 9px whitesmoke;
+  margin-top:20px;
+  margin-right:80px;
+}
+#rese
+    </style>
+</head>
+<body>
+<div class="header">
+    <h2>Admin Dashboard</h2>
+</div>
+
+<div class="sidebar">
+    <h2>Operation</h2>
+    <a href="Reg.html"><button id="submit"> AddUsers</button></a>
+    <a href="Panel.jsp"><button id="submit">Customer</button></a>
+    <a href="Bookpanel.jsp"><button id="submit">Books</button></a>
+    <a href="salse.jsp"><button id="submit">Sales</button></a>
+    <a href="login.html"><button id="submit">Logout</button></a>
+</div>
+
+<div class="main">
+    <div class="card">
+        <h3>Welcome, Admin</h3>
+        <p>This is your dashboard overview.</p>
+    </div>
+
+    <div class="card">
+        <h4>Statistics</h4>
+        <ul>
+            <li>Total Books: 120</li>
+            <li>Active Sessions: 15</li>
+            <li>Reports Generated: 25</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>

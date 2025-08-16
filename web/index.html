@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Home</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!DOCTYPE html>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+        }
+        .navbar {
+            background-color:purple;
+            padding: 15px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+        }
+        .navbar h1 {
+            margin: 0;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') no-repeat center center;
+            background-size: cover;
+            height: 400px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 48px;
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+        }
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+        .books {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .book {
+            background: white;
+            padding: 20px;
+            width: 200px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .book img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .footer {
+            background: purple;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Pahena Edu Bookshop</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="customerview.jsp">Books</a>
+        <a href="login.html">Login</a>
+        <a href="NewPage.jsp">Buy</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h2>Discover Your Next Favorite Book</h2>
+</div>
+
+<div class="section">
+    <h2>Popular Books</h2>
+    <div class="books">
+        <div class="book">
+           
+            <h4>The Great Gatsby</h4>
+            <p>By F. Scott Fitzgerald</p>
+        </div>
+ <div class="book">
+            
+            <h4>1984</h4>
+            <p>By George Orwell</p>
+        </div>
+        <div class="book">
+           
+            <h4>Harry Potter</h4>
+            <p>By J.K. Rowling</p>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; 2025 BookWorld. All rights reserved.</p>
+</div>
+
+    </body>
+</html>

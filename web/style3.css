@@ -1,0 +1,52 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jul 20, 2025, 11:01:22 AM
+    Author     : Soft
+*/
+
+
+#Log{
+    background-color:violet;
+height:50px;
+width:100%;
+}
+
+
+
+#pass
+{
+color:violet;
+font-size:20px;
+}
+
+#enter {
+  padding: 5px 20px;
+  font-size: 20px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  color:white;
+  background-color:violet;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 0 9px violet;
+  margin-top:30px;
+  margin-right:80px;
+}
+#reset {
+  padding: 5px 20px;
+  font-size: 20px;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  color:white;
+  background-color:violet;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 0 9px violet;
+  margin-top:30px;
+  float-left:100px;
+}
